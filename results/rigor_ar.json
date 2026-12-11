@@ -1,0 +1,967 @@
+{
+  "sample": {
+    "n_learners": 89,
+    "n_classrooms": 8,
+    "n_features": 97,
+    "learners_per_classroom": {
+      "1": 9,
+      "2": 11,
+      "3": 12,
+      "4": 7,
+      "5": 14,
+      "6": 19,
+      "7": 9,
+      "8": 8
+    },
+    "n_ar": 54,
+    "n_non_ar": 35
+  },
+  "leakage_audit": [
+    {
+      "variable": "esq1.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq2.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq3.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq4.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq5.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq6.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq7.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq8.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq9.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq10.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq11.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq12.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq13.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq14.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq15.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq16.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq17.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq18.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq19.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq20.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq21.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq22.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq23.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq24.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "esq25.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq1.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq2.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq3.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq4.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq5.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq6.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq7.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq8.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq9.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq10.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq11.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq12.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq13.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq14.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq15.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq16.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq17.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq18.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq19.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq20.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq21.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq22.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq23.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "seq24.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs1.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs2.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs3.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs4.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs5.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs6.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs7.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs8.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs9.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs10.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs11.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs12.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs13.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs14.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs15.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "ccs16.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "obq1.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "obq2.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "obq3.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ1.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ2.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ3.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ4.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ5.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ6.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ7.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ8.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ9.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ10.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ11.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ12.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ13.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ14.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ15.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ16.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ17.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ18.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ19.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ20.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ21.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ22.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ23.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ24.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "SDQ25.post",
+      "reason": "measured after the intervention; not available at prediction time",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi1",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi2",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi3",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi4",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi5",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi6",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi7",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi8",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi9",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi10",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi11",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi12",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi13",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi14",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi15",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi16",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi17",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi18",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi19",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi20",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi21",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi22",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi23",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "imi24",
+      "reason": "post-session motivation inventory; administered to the AR arm only",
+      "stage": "1. timestamp screen"
+    },
+    {
+      "variable": "token",
+      "reason": "learner identifier; carries no generalisable signal",
+      "stage": "2. identifier screen"
+    },
+    {
+      "variable": "classroom",
+      "reason": "cluster identifier; used for grouping, never as a feature",
+      "stage": "2. identifier screen"
+    },
+    {
+      "variable": "seq1.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq2.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq3.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq4.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq5.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq6.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq7.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq8.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq9.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq10.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq11.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq12.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq13.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq14.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq15.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq16.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq17.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq18.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq19.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq20.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq21.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq22.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq23.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq24.post",
+      "reason": "exact summand of the target (identity check, max |dev| = 0)",
+      "stage": "3. arithmetic identity screen"
+    },
+    {
+      "variable": "seq total .post",
+      "reason": "the target itself",
+      "stage": "3. arithmetic identity screen"
+    }
+  ],
+  "baseline_ladder_loco": {
+    "post": {
+      "mean": {
+        "r2_loco": -0.05318876495924951,
+        "r2_loco_ci95_cluster": [
+          -0.18429295507848664,
+          -0.020846754606793187
+        ],
+        "mae": 0.12280070752152143,
+        "mae_ci95_cluster": [
+          0.10240871194312079,
+          0.14747590980302377
+        ],
+        "rmse": 0.15894199596382064
+      },
+      "pretest_linear": {
+        "r2_loco": -0.32922087983458703,
+        "r2_loco_ci95_cluster": [
+          -1.023080380493965,
+          0.04191481511613853
+        ],
+        "mae": 0.1400001825841568,
+        "mae_ci95_cluster": [
+          0.11886239298991132,
+          0.16038993086883865
+        ],
+        "rmse": 0.17855998101138665
+      },
+      "ridge": {
+        "r2_loco": 0.1681259110257235,
+        "r2_loco_ci95_cluster": [
+          -0.10435258132000168,
+          0.301075736464385
+        ],
+        "mae": 0.10997822699347877,
+        "mae_ci95_cluster": [
+          0.09091368027722914,
+          0.12953814762355337
+        ],
+        "rmse": 0.14125842261560237
+      },
+      "random_forest": {
+        "r2_loco": 0.2931035222795735,
+        "r2_loco_ci95_cluster": [
+          0.010266919925899115,
+          0.44835736670310505
+        ],
+        "mae": 0.10104216747699189,
+        "mae_ci95_cluster": [
+          0.07885484196632922,
+          0.11943855797560013
+        ],
+        "rmse": 0.13021573377650356
+      },
+      "gradient_boosting": {
+        "r2_loco": 0.22277076833457587,
+        "r2_loco_ci95_cluster": [
+          -0.13681275361311923,
+          0.435033357412143
+        ],
+        "mae": 0.1072684814663217,
+        "mae_ci95_cluster": [
+          0.08488389565033244,
+          0.12387900776267037
+        ],
+        "rmse": 0.1365400686179044
+      }
+    },
+    "gain": {
+      "mean": {
+        "r2_loco": -0.042140946712225125,
+        "r2_loco_ci95_cluster": [
+          -0.14038534143693665,
+          -0.02104050637344157
+        ],
+        "mae": 0.1017227090696563,
+        "mae_ci95_cluster": [
+          0.08971927727035427,
+          0.11416137369230141
+        ],
+        "rmse": 0.13610552517920432
+      },
+      "pretest_linear": {
+        "r2_loco": -0.7936727525907108,
+        "r2_loco_ci95_cluster": [
+          -1.3445343558902598,
+          -0.4109542299888001
+        ],
+        "mae": 0.14000018258415683,
+        "mae_ci95_cluster": [
+          0.11970523436148996,
+          0.15946475392246603
+        ],
+        "rmse": 0.17855998101138668
+      },
+      "ridge": {
+        "r2_loco": -0.059077872630292516,
+        "r2_loco_ci95_cluster": [
+          -0.24370496493810676,
+          0.03423031110336605
+        ],
+        "mae": 0.10255544712670897,
+        "mae_ci95_cluster": [
+          0.08908337848161522,
+          0.11686607596919094
+        ],
+        "rmse": 0.13720706449384615
+      },
+      "random_forest": {
+        "r2_loco": -0.013651950031997373,
+        "r2_loco_ci95_cluster": [
+          -0.1466939468421111,
+          0.04493444514251488
+        ],
+        "mae": 0.1008610403103153,
+        "mae_ci95_cluster": [
+          0.08742612912646029,
+          0.11291574004881827
+        ],
+        "rmse": 0.13423227653075795
+      },
+      "gradient_boosting": {
+        "r2_loco": 0.01823260266389426,
+        "r2_loco_ci95_cluster": [
+          -0.19069413671075855,
+          0.13047430778184202
+        ],
+        "mae": 0.10143170351891771,
+        "mae_ci95_cluster": [
+          0.08847274605808113,
+          0.11333549484409376
+        ],
+        "rmse": 0.13210426180372298
+      }
+    }
+  },
+  "clustering_inflation": {
+    "post": {
+      "random_learner_split_r2_mean": 0.29440981952119055,
+      "random_learner_split_r2_sd": 0.03020994358822438,
+      "classroom_held_out_r2": 0.2931035222795735,
+      "inflation": 0.0013062972416170715
+    },
+    "gain": {
+      "random_learner_split_r2_mean": 0.053277523373907176,
+      "random_learner_split_r2_sd": 0.03574701370445431,
+      "classroom_held_out_r2": -0.013651950031997373,
+      "inflation": 0.06692947340590455
+    }
+  },
+  "classroom_influence": {
+    "1": {
+      "n": 9,
+      "r2_on_this_classroom": 0.4416536808910603,
+      "r2_excluding_this_classroom": 0.26331247856844486
+    },
+    "2": {
+      "n": 11,
+      "r2_on_this_classroom": -0.14836649507669009,
+      "r2_excluding_this_classroom": 0.34064941622106115
+    },
+    "3": {
+      "n": 12,
+      "r2_on_this_classroom": -1.9407311707063646,
+      "r2_excluding_this_classroom": 0.3479702718389297
+    },
+    "4": {
+      "n": 7,
+      "r2_on_this_classroom": 0.06068488345674172,
+      "r2_excluding_this_classroom": 0.2921049980171415
+    },
+    "5": {
+      "n": 14,
+      "r2_on_this_classroom": -0.1971399991358671,
+      "r2_excluding_this_classroom": 0.31797016856541893
+    },
+    "6": {
+      "n": 19,
+      "r2_on_this_classroom": 0.2617282886289799,
+      "r2_excluding_this_classroom": 0.26944071831890426
+    },
+    "7": {
+      "n": 9,
+      "r2_on_this_classroom": 0.8768700557222712,
+      "r2_excluding_this_classroom": 0.24150501228824306
+    },
+    "8": {
+      "n": 8,
+      "r2_on_this_classroom": 0.48212929816487127,
+      "r2_excluding_this_classroom": 0.24502404983816295
+    }
+  },
+  "overall_loco_r2_post": 0.2931035222795736,
+  "overall_loco_r2_post_wild_cluster_ci": [
+    0.01190508216147452,
+    0.02200719248443197
+  ],
+  "controls": {
+    "permuted_outcome_ridge_r2": {
+      "mean": -0.057730941594782925,
+      "p95": -0.012634859392773593
+    },
+    "shuffled_classroom_labels_r2": {
+      "mean": 0.30615677175399836,
+      "sd": 0.04924078921937509
+    },
+    "invalid_positive_control_r2": 0.9808249931274887
+  },
+  "missing_data_sensitivity": {
+    "fold_wise_median": -0.442470132329819,
+    "fold_wise_mean": -0.46565153366748224,
+    "fold_wise_most_frequent": -0.4830444619249259,
+    "complete_case": {
+      "n": 68,
+      "r2": 0.28959880698017393
+    }
+  },
+  "power": {
+    "n_learners": 89,
+    "n_clusters": 8,
+    "mde_r2_80pct_power_alpha05_p10": 0.015259900959622949,
+    "outcome_sd": 0.1548765100272859,
+    "assumed_icc": 0.1,
+    "design_effect": 2.0125,
+    "mde_standardised_mean_difference": 0.4210473831724934
+  }
+}

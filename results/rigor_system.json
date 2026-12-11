@@ -1,0 +1,63 @@
+{
+  "explanation_descriptive": {
+    "qwen2.5:3b": {
+      "n_calls": 1200,
+      "malformed_transcript_lines": 0,
+      "parse_success_rate": 1.0,
+      "parser_failure_rate": 0.0,
+      "rationale_available_rate": 1.0,
+      "rationale_median_words": 12.0,
+      "names_a_supplied_variable_rate": 0.8991666666666667,
+      "names_an_unsupplied_variable_rate": 0.0025,
+      "override_action_named_rate": 0.5716666666666667,
+      "override_action_legal_rate": 1.0,
+      "identical_rationale_across_repeats_rate": 0.995,
+      "audit_record_completeness": 1.0,
+      "note": "Descriptive only. None of these measures faithfulness, correctness of reasoning, or usefulness to a teacher."
+    },
+    "qwen2.5:7b": {
+      "n_calls": 1201,
+      "malformed_transcript_lines": 1,
+      "parse_success_rate": 1.0,
+      "parser_failure_rate": 0.0,
+      "rationale_available_rate": 1.0,
+      "rationale_median_words": 19.0,
+      "names_a_supplied_variable_rate": 0.9925062447960034,
+      "names_an_unsupplied_variable_rate": 0.004995836802664446,
+      "override_action_named_rate": 1.0,
+      "override_action_legal_rate": 1.0,
+      "identical_rationale_across_repeats_rate": 1.0,
+      "audit_record_completeness": 1.0,
+      "note": "Descriptive only. None of these measures faithfulness, correctness of reasoning, or usefulness to a teacher."
+    }
+  },
+  "runtime": {
+    "components": {
+      "hardware": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel, Windows 10",
+      "python": "3.10.4",
+      "deterministic_rule_screen_ms": 0.06910039999638684,
+      "transition_model_step_ms": 0.0017277999722864479,
+      "mpc_planning_ms_per_decision": 0.318393666530028,
+      "mpc_config": "H=8, 96 candidate sequences, linear dynamics",
+      "note": "CPU only; no GPU offload. Measured with time.perf_counter over the repetition counts given."
+    },
+    "qwen2.5:3b": {
+      "model": "qwen2.5:3b",
+      "n_calls": 12,
+      "median_ms": 9335.214800026733,
+      "p90_ms": 10255.194359982852,
+      "mean_ms": 11065.310241673918,
+      "approx_tokens_per_call": 235.16666666666666,
+      "note": "Locally served, CPU only. Cost is zero; a hosted model would add network latency and per-token charges."
+    },
+    "qwen2.5:7b": {
+      "model": "qwen2.5:7b",
+      "n_calls": 12,
+      "median_ms": 14801.541649998398,
+      "p90_ms": 16220.178449997911,
+      "mean_ms": 17937.07618334641,
+      "approx_tokens_per_call": 238.16666666666666,
+      "note": "Locally served, CPU only. Cost is zero; a hosted model would add network latency and per-token charges."
+    }
+  }
+}

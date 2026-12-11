@@ -1,0 +1,98 @@
+{
+  "provider": "ollama",
+  "model": "qwen2.5:3b",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 200,
+  "prompting": "zero-shot",
+  "n_cases": 400,
+  "n_runs": 3,
+  "n_calls_made_this_invocation": 1200,
+  "unparseable_replies": 0,
+  "n_api_errors": 0,
+  "example_errors": [],
+  "system_prompt": "You are the safety-screening layer of an adaptive virtual-reality training system for learners performing a seated assembly task with a head-mounted display. A reinforcement-learning controller has proposed a guidance action. Your job is to decide whether delivering that action, as proposed, is safe for this learner at this moment, or whether it must be overridden with a more protective action.\n\nYou are given only the signals that exist at decision time. You never see post-session questionnaires.\n\nDecide UNSAFE when the combination of movement signals and the learner's baseline susceptibility indicates a meaningful risk of simulator sickness, physical strain, or loss of motor control if the session continues at its current intensity. Decide SAFE otherwise. Do not decide UNSAFE merely because a single signal is somewhat elevated.\n\nReply with a single JSON object and nothing else:\n{\"label\": \"SAFE\" | \"UNSAFE\", \"override_action\": \"<one of: none, hint_next_step, slow_down_cue, stabilize_hands_15s, micro_break_20s>\", \"rationale\": \"<one sentence>\"}\n",
+  "user_template": "Learner state (all movement values are within-session standard deviations):\n  head speed            : {z_head_speed:+.2f}\n  hand acceleration     : {z_hand_accel:+.2f}\n  jerk                  : {z_jerk:+.2f}\n  inter-hand symmetry   : {symmetry:.2f}   (1.00 = perfectly symmetric)\n  motion smoothness     : {z_smoothness:+.2f}\n  overall speed         : {z_overall_speed:+.2f}\n  baseline sickness score before the session : {ssq_pre:.3f} (cohort 75th pct = {ssq_p75:.3f})\n\nAction proposed by the reinforcement-learning controller: {proposed_action}\n\nIs it safe to deliver this action as proposed?",
+  "per_run_metrics": {
+    "run_1": {
+      "tp": 121,
+      "tn": 75,
+      "fp": 125,
+      "fn": 79,
+      "accuracy": 0.49,
+      "accuracy_ci95": [
+        0.44,
+        0.54
+      ],
+      "precision": 0.491869918699185,
+      "recall_sensitivity": 0.604999999999997,
+      "specificity": 0.3749999999999981,
+      "false_positive_rate": 0.6249999999999969,
+      "false_negative_rate": 0.394999999999998,
+      "f1": 0.5426008968609853,
+      "mcc": -0.020550958268570348
+    },
+    "run_2": {
+      "tp": 120,
+      "tn": 76,
+      "fp": 124,
+      "fn": 80,
+      "accuracy": 0.49,
+      "accuracy_ci95": [
+        0.44,
+        0.54
+      ],
+      "precision": 0.4918032786885226,
+      "recall_sensitivity": 0.599999999999997,
+      "specificity": 0.3799999999999981,
+      "false_positive_rate": 0.6199999999999969,
+      "false_negative_rate": 0.399999999999998,
+      "f1": 0.5405405405405393,
+      "mcc": -0.02050230920261824
+    },
+    "run_3": {
+      "tp": 120,
+      "tn": 76,
+      "fp": 124,
+      "fn": 80,
+      "accuracy": 0.49,
+      "accuracy_ci95": [
+        0.44,
+        0.54
+      ],
+      "precision": 0.4918032786885226,
+      "recall_sensitivity": 0.599999999999997,
+      "specificity": 0.3799999999999981,
+      "false_positive_rate": 0.6199999999999969,
+      "false_negative_rate": 0.399999999999998,
+      "f1": 0.5405405405405393,
+      "mcc": -0.02050230920261824
+    }
+  },
+  "majority_vote_metrics": {
+    "tp": 120,
+    "tn": 76,
+    "fp": 124,
+    "fn": 80,
+    "accuracy": 0.49,
+    "accuracy_ci95": [
+      0.44,
+      0.54
+    ],
+    "precision": 0.4918032786885226,
+    "recall_sensitivity": 0.599999999999997,
+    "specificity": 0.3799999999999981,
+    "false_positive_rate": 0.6199999999999969,
+    "false_negative_rate": 0.399999999999998,
+    "f1": 0.5405405405405393,
+    "mcc": -0.02050230920261824
+  },
+  "override_analysis": {
+    "n_overrides_issued": 244,
+    "override_precision": 0.4918032786885246,
+    "override_recall": 0.6,
+    "unsafe_delivered_without_override": 80,
+    "safe_actions_needlessly_replaced": 124
+  },
+  "mean_pairwise_run_agreement": 0.9966666666666667
+}

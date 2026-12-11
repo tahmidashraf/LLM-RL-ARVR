@@ -1,0 +1,241 @@
+{
+  "identities_max_abs_deviation": {
+    "SE_ALL == SE_SSE + SE_ESE + SE_ASE": 0.0,
+    "SE_ALL_H == SE_SSE_H + SE_ESE_H + SE_ASE_H": 0.0,
+    "SE_ALL == sum(SE1..SE24)": 0.0,
+    "SE_ALL_H == sum(SE1_H..SE24_H)": 0.0,
+    "ES_ALL == sum(ES1_R..ES25_R)": 0.0,
+    "ES_ALL_H == sum(ES1_R_H..ES25_R_H)": 0.0
+  },
+  "leakage_configurations": {
+    "A_v1_all_numeric_features": {
+      "desc": "v1 configuration: every numeric column except the target itself. Retains the three SE post subscales and the 24 SE post items, which sum exactly to the target.",
+      "n_features": 259,
+      "n": 65,
+      "rf": {
+        "mean": 0.8093660625534115,
+        "sd": 0.0931409074390521,
+        "ci95": [
+          0.7836409655565387,
+          0.8349719021512733
+        ],
+        "n_folds": 50
+      },
+      "ridge": {
+        "mean": 0.9383487724833948,
+        "sd": 0.0366201001856314,
+        "ci95": [
+          0.9279460419094718,
+          0.9479639405079185
+        ],
+        "n_folds": 50
+      }
+    },
+    "B_subscales_only": {
+      "desc": "Only the three post subscales SE_SSE_H, SE_ESE_H, SE_ASE_H.",
+      "n_features": 3,
+      "n": 65,
+      "rf": {
+        "mean": 0.8448160691148532,
+        "sd": 0.0843940897381675,
+        "ci95": [
+          0.8214141137225405,
+          0.8681930321271311
+        ],
+        "n_folds": 50
+      },
+      "ridge": {
+        "mean": 0.9999999999324991,
+        "sd": 1.160317742631948e-11,
+        "ci95": [
+          0.999999999929067,
+          0.9999999999354656
+        ],
+        "n_folds": 50
+      }
+    },
+    "C_items_only": {
+      "desc": "Only the 24 post SE items, subscales removed.",
+      "n_features": 24,
+      "n": 65,
+      "rf": {
+        "mean": 0.7130998153755681,
+        "sd": 0.09442099522318607,
+        "ci95": [
+          0.6865037536070623,
+          0.7384664835000644
+        ],
+        "n_folds": 50
+      },
+      "ridge": {
+        "mean": 0.9999999999778031,
+        "sd": 2.1200574989468324e-11,
+        "ci95": [
+          0.9999999999714885,
+          0.9999999999832149
+        ],
+        "n_folds": 50
+      }
+    },
+    "D_composites_removed_items_kept": {
+      "desc": "Post subscales removed but post items retained (a partial fix that does not remove the leak).",
+      "n_features": 256,
+      "n": 65,
+      "rf": {
+        "mean": 0.6126654679855557,
+        "sd": 0.13827986681351753,
+        "ci95": [
+          0.5733821064099303,
+          0.6501575212030033
+        ],
+        "n_folds": 50
+      },
+      "ridge": {
+        "mean": 0.9162681188941103,
+        "sd": 0.04868209720159841,
+        "ci95": [
+          0.9024388889727206,
+          0.9290398642787335
+        ],
+        "n_folds": 50
+      }
+    },
+    "E_leakage_free_pre_only": {
+      "desc": "Leakage-free: every post-test variable removed. Features are pre-test scales and demographics only; no feature is a constituent of the target.",
+      "n_features": 148,
+      "n": 65,
+      "rf": {
+        "mean": 0.07946326553028012,
+        "sd": 0.33096335030157054,
+        "ci95": [
+          -0.01562108868959114,
+          0.16954717741586076
+        ],
+        "n_folds": 50
+      },
+      "ridge": {
+        "mean": 0.0009985693699899034,
+        "sd": 0.39547655478785565,
+        "ci95": [
+          -0.11407722090237342,
+          0.10421848993157766
+        ],
+        "n_folds": 50
+      }
+    }
+  },
+  "leakage_free_model": {
+    "n": 89,
+    "n_features": 97,
+    "n_classrooms": 8,
+    "feature_blocks": {
+      "demographics": [
+        "grade",
+        "gender",
+        "age",
+        "cond_ar"
+      ],
+      "pre_test_items": 93
+    },
+    "target": "seq post-test total, min-max normalised to [0,1]",
+    "overlap_with_features": "none: every feature is measured before the intervention; the target is measured after it and shares no item with any feature",
+    "post": {
+      "rf": {
+        "random_kfold": {
+          "mean": 0.2641537242959121,
+          "sd": 0.18276532997414185,
+          "ci95": [
+            0.21271092370168318,
+            0.31444441841656307
+          ],
+          "n_folds": 50
+        },
+        "grouped_by_classroom": {
+          "mean": 0.10972145510743633,
+          "sd": 0.3104166304517348,
+          "ci95": [
+            -0.15716307902492427,
+            0.37590667884254936
+          ],
+          "n_folds": 5
+        }
+      },
+      "ridge": {
+        "random_kfold": {
+          "mean": 0.286638992693431,
+          "sd": 0.2058846855969461,
+          "ci95": [
+            0.22681667566314564,
+            0.3410251250026911
+          ],
+          "n_folds": 50
+        },
+        "grouped_by_classroom": {
+          "mean": 0.15444168943696726,
+          "sd": 0.21643095171230828,
+          "ci95": [
+            -0.03295517411739646,
+            0.3418385529913309
+          ],
+          "n_folds": 5
+        }
+      },
+      "permutation_test": {
+        "observed_r2": 0.23001135760536587,
+        "null_mean_r2": -0.1441073677398504,
+        "p_value": 0.009900990099009901,
+        "n_permutations": 100
+      },
+      "baseline_pretest_carryforward_r2": 0.24084453150431462
+    },
+    "gain": {
+      "rf": {
+        "random_kfold": {
+          "mean": -0.04845054967790752,
+          "sd": 0.18909662503195826,
+          "ci95": [
+            -0.10364228666152138,
+            0.0026893422753206065
+          ],
+          "n_folds": 50
+        },
+        "grouped_by_classroom": {
+          "mean": -0.06653679802718045,
+          "sd": 0.12091641238176276,
+          "ci95": [
+            -0.18849552615816192,
+            0.030606746609353985
+          ],
+          "n_folds": 5
+        }
+      },
+      "ridge": {
+        "random_kfold": {
+          "mean": -0.10399947447535168,
+          "sd": 0.23186598411602488,
+          "ci95": [
+            -0.1704516848286657,
+            -0.04122758627141476
+          ],
+          "n_folds": 50
+        },
+        "grouped_by_classroom": {
+          "mean": -0.14476660123083743,
+          "sd": 0.1118224767705365,
+          "ci95": [
+            -0.24183569407980063,
+            -0.04769750838187421
+          ],
+          "n_folds": 5
+        }
+      },
+      "permutation_test": {
+        "observed_r2": -0.13065425621979276,
+        "null_mean_r2": -0.1568265564095478,
+        "p_value": 0.39603960396039606,
+        "n_permutations": 100
+      },
+      "baseline_pretest_carryforward_r2": null
+    }
+  }
+}

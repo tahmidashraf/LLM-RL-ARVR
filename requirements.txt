@@ -1,0 +1,11 @@
+# Environment for the analyses reported in the manuscript.
+# Python 3.10.4. The analysis scripts use only the standard library plus the
+# packages below; matplotlib is needed only to regenerate the figures and
+# openpyxl only to read the FAST score workbook.
+# Versions are those present in the environment the results were produced in.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+openpyxl==3.1.5

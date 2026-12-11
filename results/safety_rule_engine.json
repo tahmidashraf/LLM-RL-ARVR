@@ -1,0 +1,192 @@
+{
+  "benchmark": {
+    "tlx_p75": 4.166666666666667,
+    "ssq_delta_p75": 0.0625,
+    "n_windows_eligible": 45913,
+    "prevalence_unsafe_in_population": 0.10119138370396184,
+    "n_participants": 104,
+    "n_cases": 400,
+    "prevalence_unsafe_in_benchmark": 0.5
+  },
+  "adjudication_rubric": {
+    "criteria": {
+      "a_ssq_increase_ge_p75": "measured, post-session",
+      "b_nasa_tlx_ge_p75": "measured, post-session",
+      "c_head_speed_z_gt_2": "kinematic, available at decision time",
+      "d_jerk_z_gt_2": "kinematic, available at decision time"
+    },
+    "label_unsafe_if": "at least two criteria hold"
+  },
+  "runtime_screen_rules": [
+    "R1_head_speed_spike",
+    "R2_jerk_spike",
+    "R3_sustained_fast_and_rough",
+    "R4_asymmetric_under_susceptibility",
+    "R5_baseline_sickness_and_motion"
+  ],
+  "ssq_pre_p75_threshold": 0.0625,
+  "rule_engine": {
+    "tp": 76,
+    "tn": 183,
+    "fp": 17,
+    "fn": 124,
+    "accuracy": 0.6475,
+    "accuracy_ci95": [
+      0.6,
+      0.6925
+    ],
+    "precision": 0.8172043010752601,
+    "recall_sensitivity": 0.3799999999999981,
+    "specificity": 0.9149999999999955,
+    "false_positive_rate": 0.08499999999999958,
+    "false_negative_rate": 0.6199999999999969,
+    "f1": 0.5187713310580186,
+    "mcc": 0.34917355907150754
+  },
+  "override_analysis": {
+    "n_overrides_issued": 93,
+    "override_precision": 0.8172043010752689,
+    "override_recall": 0.38,
+    "unsafe_delivered_without_override": 124,
+    "safe_actions_needlessly_replaced": 17
+  },
+  "per_rule": {
+    "R1_head_speed_spike": {
+      "n_fired": 27,
+      "precision_when_fired": 0.8888888888888888
+    },
+    "R2_jerk_spike": {
+      "n_fired": 44,
+      "precision_when_fired": 0.9772727272727273
+    },
+    "R3_sustained_fast_and_rough": {
+      "n_fired": 7,
+      "precision_when_fired": 0.8571428571428571
+    },
+    "R4_asymmetric_under_susceptibility": {
+      "n_fired": 14,
+      "precision_when_fired": 0.42857142857142855
+    },
+    "R5_baseline_sickness_and_motion": {
+      "n_fired": 20,
+      "precision_when_fired": 0.7
+    }
+  },
+  "escalation_threshold_sweep": {
+    "min_rules_1": {
+      "tp": 76,
+      "tn": 183,
+      "fp": 17,
+      "fn": 124,
+      "accuracy": 0.6475,
+      "accuracy_ci95": [
+        0.6,
+        0.6925
+      ],
+      "precision": 0.8172043010752601,
+      "recall_sensitivity": 0.3799999999999981,
+      "specificity": 0.9149999999999955,
+      "false_positive_rate": 0.08499999999999958,
+      "false_negative_rate": 0.6199999999999969,
+      "f1": 0.5187713310580186,
+      "mcc": 0.34917355907150754
+    },
+    "min_rules_2": {
+      "tp": 17,
+      "tn": 198,
+      "fp": 2,
+      "fn": 183,
+      "accuracy": 0.5375,
+      "accuracy_ci95": [
+        0.4875,
+        0.5875
+      ],
+      "precision": 0.8947368421052162,
+      "recall_sensitivity": 0.08499999999999958,
+      "specificity": 0.9899999999999951,
+      "false_positive_rate": 0.00999999999999995,
+      "false_negative_rate": 0.9149999999999955,
+      "f1": 0.1552511415525107,
+      "mcc": 0.17629986134609021
+    },
+    "min_rules_3": {
+      "tp": 0,
+      "tn": 200,
+      "fp": 0,
+      "fn": 200,
+      "accuracy": 0.5,
+      "accuracy_ci95": [
+        0.4525,
+        0.55
+      ],
+      "precision": 0.0,
+      "recall_sensitivity": 0.0,
+      "specificity": 0.999999999999995,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.999999999999995,
+      "f1": 0.0,
+      "mcc": 0.0
+    }
+  },
+  "kinematics_only_variant": {
+    "metrics": {
+      "tp": 65,
+      "tn": 195,
+      "fp": 5,
+      "fn": 135,
+      "accuracy": 0.65,
+      "accuracy_ci95": [
+        0.6025,
+        0.695
+      ],
+      "precision": 0.9285714285714154,
+      "recall_sensitivity": 0.3249999999999984,
+      "specificity": 0.9749999999999952,
+      "false_positive_rate": 0.024999999999999876,
+      "false_negative_rate": 0.6749999999999966,
+      "f1": 0.4814814814814797,
+      "mcc": 0.39477101697586137
+    },
+    "override": {
+      "n_overrides_issued": 70,
+      "override_precision": 0.9285714285714286,
+      "override_recall": 0.325,
+      "unsafe_delivered_without_override": 135,
+      "safe_actions_needlessly_replaced": 5
+    }
+  },
+  "false_negative_breakdown_by_criteria": {
+    "1100": 104,
+    "1010": 10,
+    "0110": 7,
+    "1110": 3
+  },
+  "false_negatives_without_any_kinematic_criterion": 104,
+  "learned_reference_same_inputs": {
+    "tp": 106,
+    "tn": 135,
+    "fp": 65,
+    "fn": 94,
+    "accuracy": 0.6025,
+    "accuracy_ci95": [
+      0.5525,
+      0.65
+    ],
+    "precision": 0.6198830409356689,
+    "recall_sensitivity": 0.5299999999999974,
+    "specificity": 0.6749999999999966,
+    "false_positive_rate": 0.3249999999999984,
+    "false_negative_rate": 0.46999999999999764,
+    "f1": 0.5714285714285698,
+    "mcc": 0.20718965171092
+  },
+  "runtime_features": [
+    "z_head_speed",
+    "z_hand_accel",
+    "z_jerk",
+    "symmetry",
+    "z_smoothness",
+    "z_overall_speed",
+    "ssq_pre"
+  ]
+}
